@@ -1,0 +1,18 @@
+# Kernel build outputs
+/obj/
+/isodir/
+/RegenOS
+/RegenOS.iso
+
+# Crash dumps
+core
+core.*
+*.core
+
+# Editor and operating-system files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
